@@ -43,7 +43,14 @@ https://grabcad.com/
 
 
 ---
+## Onshape Assembly
 
+View the complete assembly model on Onshape:
+
+🔗 **Onshape Project:**  
+https://cad.onshape.com/documents/3a48f3a815c11e9098848676/w/e8b28bb15a2a34b639556c3e/e/99295912e0dd47624cb0cb0b
+
+---
 # Assembly Procedure
 
 ## Step 1

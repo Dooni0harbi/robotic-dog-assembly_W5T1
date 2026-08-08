@@ -244,19 +244,6 @@ Adjust the explode distances to clearly illustrate the complete assembly sequenc
 
 ---
 
-# Skills
-
-- Onshape
-- CAD
-- Mechanical Design
-- CAD Assembly
-- Mechanical Assembly
-- Robotics
-- Engineering Drawing
-- Exploded View
-
----
-
 # Internship Task
 
 This task was completed as part of the **Robotics Engineering Internship** at **Smart Methods** under the **Mechanical Track**. The project focused on engineering drawing, CAD modeling, mechanical assembly, and robot design using Onshape while developing practical skills in assembling robotic systems and creating professional engineering documentation.
